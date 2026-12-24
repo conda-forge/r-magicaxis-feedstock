@@ -3,7 +3,7 @@
 
 package:
   name: r-magicaxis
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 52866ea96b99036de4baea8e3436665427831fe31f7ccccccad2ca465c8627f7
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
